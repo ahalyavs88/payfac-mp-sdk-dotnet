@@ -20,5 +20,6 @@ This SDK is implemented to support the .NET plaform, including C#, VB.NET and Ma
 	
     <ItemGroup>
       <PackageReference Include="System.Configuration.ConfigurationManager" Version="4.6.0" />
+      <PackageReference Include="System.Drawing.Common" Version="4.7.2" />
     </ItemGroup>
 </Project>
