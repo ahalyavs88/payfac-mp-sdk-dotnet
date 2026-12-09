@@ -19,6 +19,6 @@ This SDK is implemented to support the .NET plaform, including C#, VB.NET and Ma
     </PropertyGroup>
 	
     <ItemGroup>
-      <PackageReference Include="System.Configuration.ConfigurationManager" Version="4.6.0" />
+      <PackageReference Include="System.Configuration.ConfigurationManager" Version="8.0.0" />
     </ItemGroup>
 </Project>
